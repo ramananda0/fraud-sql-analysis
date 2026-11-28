@@ -55,17 +55,17 @@ I wrote 12 queries in SQLite covering aggregation, `CASE`, CTEs, and window func
 ## Screenshots
 
 ![Q1](/q1.png)
-![Q2](screenshots/q2.png)
-![Q3](screenshots/q3.png)
-![Q4](screenshots/q4.png)
-![Q5](screenshots/q5.png)
-![Q6](screenshots/q6.png)
-![Q7](screenshots/q7.png)
-![Q8](screenshots/q8.png)
-![Q9](screenshots/q9.png)
-![Q10](screenshots/q10.png)
-![Q11](screenshots/q11.png)
-![Q12](screenshots/q12.png)
+![Q2](/q2.png)
+![Q3](/q3.png)
+![Q4](/q4.png)
+![Q5](/q5.png)
+![Q6](/q6.png)
+![Q7](/q7.png)
+![Q8](/q8.png)
+![Q9](/q9.png)
+![Q10](/q10.png)
+![Q11](/q11.png)
+![Q12](/q12.png)
 
 ## Limitations
 
