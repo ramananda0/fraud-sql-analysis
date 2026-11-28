@@ -54,7 +54,7 @@ I wrote 12 queries in SQLite covering aggregation, `CASE`, CTEs, and window func
 
 ## Screenshots
 
-![Q1](screenshots/q1.png)
+![Q1](/q1.png)
 ![Q2](screenshots/q2.png)
 ![Q3](screenshots/q3.png)
 ![Q4](screenshots/q4.png)
